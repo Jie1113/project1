@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一個 JS 專案</title>
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+        }
+
+        body.dark-mode {
+            --bg-color: #1a1a1a;
+            --text-color: #f0f0f0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+    </style>
+</head>
+<body>
+    <h1>你好，JavaScript！</h1>
+    <!-- 文字輸入框 -->
+    <input type="text" id="height" name="height" placeholder="請輸入您的身高">
+    <input type="text" id="weight" name="weight" placeholder="請輸入您的體重">
+    <!-- 按鈕 -->
+    <button type="button" id = "theme-btn">轉換背景顏色</button>
+
+    <button type="button">計算</button>
+    <p id="result">您的 BMI 結果會顯示在這裡</p>
+    
+    <script src="main.js"></script>
+</body>
+</html>
