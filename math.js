@@ -9,4 +9,3 @@ function multiple(a,b){
 function minus(a,b){
     return a-b;
 }
-
