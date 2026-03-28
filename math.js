@@ -9,3 +9,11 @@ function multiple(a,b){
 function minus(a,b){
     return a-b;
 }
+
+function compare(a,b){
+    if(a>b){
+        return 1
+    }else{
+        return -1
+    }
+}
